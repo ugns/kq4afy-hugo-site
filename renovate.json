@@ -2,28 +2,23 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended",
-    ":gitSignOff"
+    ":gitSignOff",
+    "helpers:pinGitHubActionDigests"
   ],
   "minimumReleaseAge": "3 days",
-  "platformAutomerge": true,
+  "automerge": false,
+  "platformAutomerge": false,
+  "lockFileMaintenance": {
+    "enabled": true
+  },
   "packageRules": [
     {
       "matchManagers": [
-        "gomod",
-        "github-actions",
-        "npm",
-        "terraform"
+        "gomod"
       ],
       "matchDepTypes": [
         "indirect"
       ],
-      "matchUpdateTypes": [
-        "minor",
-        "patch",
-        "pin",
-        "digest"
-      ],
-      "automerge": true,
       "enabled": true
     }
   ]
