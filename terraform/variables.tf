@@ -13,3 +13,9 @@ variable "aliases" {
   type        = list(string)
   default     = []
 }
+
+variable "amplify_redeploy_schedule_expression" {
+  description = "Schedule expression for Amplify redeployment (default: daily at 6am UTC)"
+  type        = string
+  default     = "cron(0 6 * * ? *)"
+}
