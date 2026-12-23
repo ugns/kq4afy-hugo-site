@@ -68,7 +68,7 @@ jobs:
           PLAN_ARTIFACT_PASSWORD: ${{ secrets.TERRAFORM_PLAN_ARTIFACT_PASSWORD }}
         run: |
           test -n "$PLAN_ARTIFACT_PASSWORD"
-          tar -czf - .planfile .terraform.lock.hcl |
+          tar -czf - .planfile .terraform.lock.hcl amplify_redeploy_lambda.zip |
             openssl enc -aes-256-cbc -salt -pbkdf2 -iter 600000 -pass env:PLAN_ARTIFACT_PASSWORD -out "$RUNNER_TEMP/terraform-plan.enc"
       - uses: actions/upload-artifact@v7
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy
