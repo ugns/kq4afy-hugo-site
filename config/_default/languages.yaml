@@ -1,7 +1,7 @@
 en:
-  disabled: false
-  languageCode: ""
-  languageDirection: ""
-  languageName: ""
-  title: ""
-  weight: 0
+  label: English
+  locale: en-US
+  weight: 1
+  params:
+    author:
+      name: "Jeremy (KQ4AFY) Bouse"
