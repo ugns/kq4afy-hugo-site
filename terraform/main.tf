@@ -2,13 +2,7 @@ resource "aws_amplify_app" "website" {
   name       = var.domain_name
   repository = var.repository
 
-  platform                    = "WEB"
-  enable_auto_branch_creation = true
-  enable_branch_auto_deletion = true
-  auto_branch_creation_patterns = [
-    "*",
-    "*/**",
-  ]
+  platform = "WEB"
 
   custom_rule {
     source = "/.well-known/<*>"
