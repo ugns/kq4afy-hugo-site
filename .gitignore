@@ -36,3 +36,6 @@ package-json.lock
 public/
 node_modules/
 resources/
+
+terraform/amplify_redeploy_lambda.zip
+terraform/.planfile
