@@ -3,7 +3,7 @@ module github.com/jbouse/kq4afy-hugo-site
 go 1.21
 
 require (
-	github.com/GoogleChrome/workbox v7.3.0+incompatible // indirect
+	github.com/GoogleChrome/workbox v7.4.1+incompatible // indirect
 	github.com/KaTeX/KaTeX v0.16.22 // indirect
 	github.com/Templarian/MaterialDesign-SVG v7.4.47+incompatible // indirect
 	github.com/desandro/masonry v4.2.2+incompatible // indirect
