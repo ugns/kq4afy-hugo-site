@@ -4,4 +4,4 @@ aliases = [
   "kq4afy.xyz"
 ]
 
-repository = "https://github.com/ugns/kq4afy-hugo-site"
+repository = "https://github.com/ugns/kq4afy.radio"
